@@ -1,0 +1,16 @@
+# Large / raw / external / runtime data & caches (excluded from code+docs repo)
+RAW DATA/
+external/
+store/
+incoming/
+_archive/
+research/chronos2_weights/
+
+# Python, pytest, matplotlib & temporary caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+research/.mplconfig/
+*.tmp
+*.bak

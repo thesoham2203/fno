@@ -1,0 +1,107 @@
+# Frozen Research Pipeline Configuration (Locked Prior to Any 2016-2026 Test Evaluation)
+# All design choices and hyperparameters were selected strictly on <= 2015-12-31 data.
+
+paths:
+  store_dir: "D:/fno/store"
+  index_ohlc_vix_path: "D:/fno/store/index_ohlc_vix.parquet"
+  daily_index_step_a_path: "D:/fno/research/daily_index_with_monthly_iv.parquet"
+  portal_vol_csv: "D:/fno/Indices & Benchmarks Analysis/Daily Volatility of Major Indices (%)/NSE_dailyVolaitility_Monthly_2026-12-14.csv"
+  research_dir: "D:/fno/research"
+  forecasts_dir: "D:/fno/research/forecasts"
+  plots_dir: "D:/fno/research/plots"
+  results_table_csv: "D:/fno/research/results_table.csv"
+  results_md: "D:/fno/research/results.md"
+  chronos_weights_dir: "D:/fno/research/chronos2_weights"
+
+symbols:
+  primary: "NIFTY"
+  secondary: "BANKNIFTY"
+
+target:
+  # Selected from pre-test monthly correlation vs NSE_dailyVolaitility_Monthly:
+  # close_to_close_sq r=0.996745 (vol) / 0.999500 (var) > oc_plus_gk r=0.959084 / 0.987395
+  variance_proxy: "close_to_close_sq"
+  var_floor: 1.0e-8  # Pre-2016 p01 calibration to avoid log(0) & QLIKE singularity on 0-return days
+  trading_days_per_year: 252
+  horizons: [1, 5, 10, 21]
+
+split:
+  non_vix_train_start: "2005-01-01"
+  vix_train_start: "2010-07-19"
+  test_start: "2016-01-01"
+  test_end: "2026-12-11"
+  refit_frequency: "annual_january"
+  embargo_mode: "strict_target_end_before_cutoff"  # Purges last h trading days before Jan 1 cutoff
+  subsample_step: 1  # Forecast every test date (runtime < 30 min)
+
+features:
+  har_lags:
+    daily: 1
+    weekly: 5
+    monthly: 22
+  expiry_week_max_dte: 6
+  pcr_clip_min: 1.0e-3
+  m4_continuous_cols:
+    - "log_v_d"
+    - "log_v_w"
+    - "log_v_m"
+    - "log_vix"
+    - "iv_spread"
+    - "log_pcr_near"
+    - "log_pcr_all"
+    - "rel_chg_oi"
+    - "near_dte"
+    - "is_expiry_week"
+    - "overnight_gap"
+    - "abs_gap"
+
+models:
+  seed: 42
+  M0_naive:
+    window_days: 22
+  M1_log_har:
+    smearing: true
+  M2_gjr_garch:
+    p: 1
+    o: 1
+    q: 1
+    mean: "Constant"  # Selected on 2013-2015 CV over Zero
+    dist: "t"
+    return_scale: 100.0
+  M3_vix_ols:
+    smearing: true
+  M4_har_x:
+    smearing: true
+  M5_lgbm:
+    # Selected strictly on 2013-2015 CV among shallow strongly regularized candidates
+    max_depth: 2
+    num_leaves: 4
+    min_child_samples: 60
+    learning_rate: 0.03
+    n_estimators: 120
+    reg_alpha: 1.5
+    reg_lambda: 8.0
+    subsample: 0.8
+    subsample_freq: 1
+    colsample_bytree: 0.8
+    random_state: 42
+    deterministic: true
+    n_jobs: 1
+    smearing: true
+  M6_chronos2:
+    context_length: 512
+    prediction_length: 21
+    batch_size: 64
+    device: "cpu"
+    quantile_levels: [0.01, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+    variance_agg: "trapezoid_exp_quantiles"
+    covariates: ["log_vix"]
+
+evaluation:
+  vix_regimes:
+    low_lt: 13.0
+    high_gt: 20.0
+  dm_baselines: ["M1_log_har", "M3_vix_ols"]
+  bootstrap_reps: 1000
+  bootstrap_block_min: 21
+  bootstrap_seed: 42

@@ -1,0 +1,2414 @@
+{
+  "fit_date": "2026-12-11",
+  "last_rebuild_month": "2026-12",
+  "config_hash": "b0b76555d70a18bcc6459281c565b85ca650aa6895a9a53db9978b20acd60b67",
+  "trading_days_per_year": 252,
+  "regime_thresholds": {
+    "low_lt": 13.0,
+    "high_gt": 20.0
+  },
+  "sparse_prior_n": 100.0,
+  "note": "EOD-based, ATM implied volatility only; not a trading signal",
+  "entries": {
+    "NIFTY|india_vix|h1|all": {
+      "fit_date": "2026-12-11",
+      "n": 4067,
+      "effective_n": 4067.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.785809,
+        "k_10pct": 1.37455,
+        "k_05pct": 1.697108
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.785809,
+        "k_10pct": 1.37455,
+        "k_05pct": 1.697108
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.785809,
+        "k_10pct": 1.37455,
+        "k_05pct": 1.697108
+      },
+      "path_touch_rates": {
+        "0.5": 0.853209,
+        "1.0": 0.370052,
+        "1.5": 0.13253
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3815,
+          "effective_n": 3815.0,
+          "k_32pct": 0.786657,
+          "k_10pct": 1.376125,
+          "k_05pct": 1.685169,
+          "k_32pct_shrunk": 0.786657,
+          "k_10pct_shrunk": 1.376125,
+          "k_05pct_shrunk": 1.685169
+        },
+        "excl_2026": {
+          "n": 3834,
+          "effective_n": 3834.0,
+          "k_32pct": 0.783757,
+          "k_10pct": 1.355508,
+          "k_05pct": 1.680112,
+          "k_32pct_shrunk": 0.783757,
+          "k_10pct_shrunk": 1.355508,
+          "k_05pct_shrunk": 1.680112
+        }
+      }
+    },
+    "NIFTY|india_vix|h1|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 717,
+      "effective_n": 717.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.791085,
+        "k_10pct": 1.331179,
+        "k_05pct": 1.58318
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.791085,
+        "k_10pct": 1.331179,
+        "k_05pct": 1.58318
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.791085,
+        "k_10pct": 1.331179,
+        "k_05pct": 1.58318
+      },
+      "path_touch_rates": {
+        "0.5": 0.859135,
+        "1.0": 0.365411,
+        "1.5": 0.121339
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 714,
+          "effective_n": 714.0,
+          "k_32pct": 0.785878,
+          "k_10pct": 1.326795,
+          "k_05pct": 1.57146,
+          "k_32pct_shrunk": 0.785878,
+          "k_10pct_shrunk": 1.326795,
+          "k_05pct_shrunk": 1.57146
+        },
+        "excl_2026": {
+          "n": 641,
+          "effective_n": 641.0,
+          "k_32pct": 0.794294,
+          "k_10pct": 1.306203,
+          "k_05pct": 1.516682,
+          "k_32pct_shrunk": 0.794294,
+          "k_10pct_shrunk": 1.306203,
+          "k_05pct_shrunk": 1.516682
+        }
+      }
+    },
+    "NIFTY|india_vix|h1|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2386,
+      "effective_n": 2386.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.780263,
+        "k_10pct": 1.386781,
+        "k_05pct": 1.733429
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.780263,
+        "k_10pct": 1.386781,
+        "k_05pct": 1.733429
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.780263,
+        "k_10pct": 1.386781,
+        "k_05pct": 1.733429
+      },
+      "path_touch_rates": {
+        "0.5": 0.84912,
+        "1.0": 0.364208,
+        "1.5": 0.131182
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2312,
+          "effective_n": 2312.0,
+          "k_32pct": 0.784731,
+          "k_10pct": 1.387025,
+          "k_05pct": 1.725692,
+          "k_32pct_shrunk": 0.784731,
+          "k_10pct_shrunk": 1.387025,
+          "k_05pct_shrunk": 1.725692
+        },
+        "excl_2026": {
+          "n": 2248,
+          "effective_n": 2248.0,
+          "k_32pct": 0.774221,
+          "k_10pct": 1.363721,
+          "k_05pct": 1.718821,
+          "k_32pct_shrunk": 0.774221,
+          "k_10pct_shrunk": 1.363721,
+          "k_05pct_shrunk": 1.718821
+        }
+      }
+    },
+    "NIFTY|india_vix|h1|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 964,
+      "effective_n": 964.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.797303,
+        "k_10pct": 1.388173,
+        "k_05pct": 1.719849
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.797303,
+        "k_10pct": 1.388173,
+        "k_05pct": 1.719849
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.797303,
+        "k_10pct": 1.388173,
+        "k_05pct": 1.719849
+      },
+      "path_touch_rates": {
+        "0.5": 0.858921,
+        "1.0": 0.387967,
+        "1.5": 0.144191
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 789,
+          "effective_n": 789.0,
+          "k_32pct": 0.794336,
+          "k_10pct": 1.397362,
+          "k_05pct": 1.716502,
+          "k_32pct_shrunk": 0.794336,
+          "k_10pct_shrunk": 1.397362,
+          "k_05pct_shrunk": 1.716502
+        },
+        "excl_2026": {
+          "n": 945,
+          "effective_n": 945.0,
+          "k_32pct": 0.789725,
+          "k_10pct": 1.385915,
+          "k_05pct": 1.7143,
+          "k_32pct_shrunk": 0.789725,
+          "k_10pct_shrunk": 1.385915,
+          "k_05pct_shrunk": 1.7143
+        }
+      }
+    },
+    "NIFTY|india_vix|h5|all": {
+      "fit_date": "2026-12-11",
+      "n": 4063,
+      "effective_n": 812.6,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.871989,
+        "k_10pct": 1.441973,
+        "k_05pct": 1.773427
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.871989,
+        "k_10pct": 1.441973,
+        "k_05pct": 1.773427
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.871989,
+        "k_10pct": 1.441973,
+        "k_05pct": 1.773427
+      },
+      "path_touch_rates": {
+        "0.5": 0.923702,
+        "1.0": 0.448929,
+        "1.5": 0.169579
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3811,
+          "effective_n": 762.2,
+          "k_32pct": 0.873035,
+          "k_10pct": 1.436609,
+          "k_05pct": 1.752598,
+          "k_32pct_shrunk": 0.873035,
+          "k_10pct_shrunk": 1.436609,
+          "k_05pct_shrunk": 1.752598
+        },
+        "excl_2026": {
+          "n": 3834,
+          "effective_n": 766.8,
+          "k_32pct": 0.869736,
+          "k_10pct": 1.434672,
+          "k_05pct": 1.757378,
+          "k_32pct_shrunk": 0.869736,
+          "k_10pct_shrunk": 1.434672,
+          "k_05pct_shrunk": 1.757378
+        }
+      }
+    },
+    "NIFTY|india_vix|h5|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 717,
+      "effective_n": 143.4,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.872,
+        "k_10pct": 1.494055,
+        "k_05pct": 1.794386
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.872,
+        "k_10pct": 1.494055,
+        "k_05pct": 1.794386
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.872,
+        "k_10pct": 1.494055,
+        "k_05pct": 1.794386
+      },
+      "path_touch_rates": {
+        "0.5": 0.933054,
+        "1.0": 0.453278,
+        "1.5": 0.172943
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 714,
+          "effective_n": 142.8,
+          "k_32pct": 0.873366,
+          "k_10pct": 1.494156,
+          "k_05pct": 1.796096,
+          "k_32pct_shrunk": 0.873366,
+          "k_10pct_shrunk": 1.494156,
+          "k_05pct_shrunk": 1.796096
+        },
+        "excl_2026": {
+          "n": 641,
+          "effective_n": 128.2,
+          "k_32pct": 0.872314,
+          "k_10pct": 1.492345,
+          "k_05pct": 1.812238,
+          "k_32pct_shrunk": 0.872314,
+          "k_10pct_shrunk": 1.492345,
+          "k_05pct_shrunk": 1.812238
+        }
+      }
+    },
+    "NIFTY|india_vix|h5|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2382,
+      "effective_n": 476.4,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.889605,
+        "k_10pct": 1.445096,
+        "k_05pct": 1.798131
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.889605,
+        "k_10pct": 1.445096,
+        "k_05pct": 1.798131
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.889605,
+        "k_10pct": 1.445096,
+        "k_05pct": 1.798131
+      },
+      "path_touch_rates": {
+        "0.5": 0.922754,
+        "1.0": 0.450882,
+        "1.5": 0.176322
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2308,
+          "effective_n": 461.6,
+          "k_32pct": 0.885948,
+          "k_10pct": 1.441718,
+          "k_05pct": 1.789511,
+          "k_32pct_shrunk": 0.885948,
+          "k_10pct_shrunk": 1.441718,
+          "k_05pct_shrunk": 1.789511
+        },
+        "excl_2026": {
+          "n": 2248,
+          "effective_n": 449.6,
+          "k_32pct": 0.887303,
+          "k_10pct": 1.437265,
+          "k_05pct": 1.773819,
+          "k_32pct_shrunk": 0.887303,
+          "k_10pct_shrunk": 1.437265,
+          "k_05pct_shrunk": 1.773819
+        }
+      }
+    },
+    "NIFTY|india_vix|h5|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 964,
+      "effective_n": 192.8,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.825664,
+        "k_10pct": 1.377055,
+        "k_05pct": 1.694543
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.825664,
+        "k_10pct": 1.377055,
+        "k_05pct": 1.694543
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.825664,
+        "k_10pct": 1.377055,
+        "k_05pct": 1.694543
+      },
+      "path_touch_rates": {
+        "0.5": 0.919087,
+        "1.0": 0.440871,
+        "1.5": 0.150415
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 789,
+          "effective_n": 157.8,
+          "k_32pct": 0.831155,
+          "k_10pct": 1.345586,
+          "k_05pct": 1.631929,
+          "k_32pct_shrunk": 0.831155,
+          "k_10pct_shrunk": 1.345586,
+          "k_05pct_shrunk": 1.631929
+        },
+        "excl_2026": {
+          "n": 945,
+          "effective_n": 189.0,
+          "k_32pct": 0.820433,
+          "k_10pct": 1.376914,
+          "k_05pct": 1.692817,
+          "k_32pct_shrunk": 0.820433,
+          "k_10pct_shrunk": 1.376914,
+          "k_05pct_shrunk": 1.692817
+        }
+      }
+    },
+    "NIFTY|india_vix|h10|all": {
+      "fit_date": "2026-12-11",
+      "n": 4058,
+      "effective_n": 405.8,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.871364,
+        "k_10pct": 1.472721,
+        "k_05pct": 1.784071
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.871364,
+        "k_10pct": 1.472721,
+        "k_05pct": 1.784071
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.871364,
+        "k_10pct": 1.472721,
+        "k_05pct": 1.784071
+      },
+      "path_touch_rates": {
+        "0.5": 0.936915,
+        "1.0": 0.466732,
+        "1.5": 0.173731
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3806,
+          "effective_n": 380.6,
+          "k_32pct": 0.871085,
+          "k_10pct": 1.445476,
+          "k_05pct": 1.741562,
+          "k_32pct_shrunk": 0.871085,
+          "k_10pct_shrunk": 1.445476,
+          "k_05pct_shrunk": 1.741562
+        },
+        "excl_2026": {
+          "n": 3834,
+          "effective_n": 383.4,
+          "k_32pct": 0.865243,
+          "k_10pct": 1.441186,
+          "k_05pct": 1.75282,
+          "k_32pct_shrunk": 0.865243,
+          "k_10pct_shrunk": 1.441186,
+          "k_05pct_shrunk": 1.75282
+        }
+      }
+    },
+    "NIFTY|india_vix|h10|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 717,
+      "effective_n": 71.7,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_lt_13' (effective_n=71.7 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.889667,
+        "k_10pct": 1.476218,
+        "k_05pct": 1.732132
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.915194,
+        "k_10pct": 1.481096,
+        "k_05pct": 1.659693
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.889667,
+        "k_10pct": 1.476218,
+        "k_05pct": 1.732132
+      },
+      "path_touch_rates": {
+        "0.5": 0.944212,
+        "1.0": 0.499303,
+        "1.5": 0.199442
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 714,
+          "effective_n": 71.4,
+          "k_32pct": 0.91576,
+          "k_10pct": 1.481191,
+          "k_05pct": 1.659959,
+          "k_32pct_shrunk": 0.889695,
+          "k_10pct_shrunk": 1.460354,
+          "k_05pct_shrunk": 1.707569
+        },
+        "excl_2026": {
+          "n": 641,
+          "effective_n": 64.1,
+          "k_32pct": 0.905025,
+          "k_10pct": 1.449479,
+          "k_05pct": 1.622847,
+          "k_32pct_shrunk": 0.880782,
+          "k_10pct_shrunk": 1.444425,
+          "k_05pct_shrunk": 1.702051
+        }
+      }
+    },
+    "NIFTY|india_vix|h10|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2377,
+      "effective_n": 237.7,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.895412,
+        "k_10pct": 1.533102,
+        "k_05pct": 1.850247
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.895412,
+        "k_10pct": 1.533102,
+        "k_05pct": 1.850247
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.895412,
+        "k_10pct": 1.533102,
+        "k_05pct": 1.850247
+      },
+      "path_touch_rates": {
+        "0.5": 0.93395,
+        "1.0": 0.480438,
+        "1.5": 0.185528
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2303,
+          "effective_n": 230.3,
+          "k_32pct": 0.893665,
+          "k_10pct": 1.522012,
+          "k_05pct": 1.824264,
+          "k_32pct_shrunk": 0.893665,
+          "k_10pct_shrunk": 1.522012,
+          "k_05pct_shrunk": 1.824264
+        },
+        "excl_2026": {
+          "n": 2248,
+          "effective_n": 224.8,
+          "k_32pct": 0.89485,
+          "k_10pct": 1.523029,
+          "k_05pct": 1.80534,
+          "k_32pct_shrunk": 0.89485,
+          "k_10pct_shrunk": 1.523029,
+          "k_05pct_shrunk": 1.80534
+        }
+      }
+    },
+    "NIFTY|india_vix|h10|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 964,
+      "effective_n": 96.4,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_gt_20' (effective_n=96.4 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.837095,
+        "k_10pct": 1.402143,
+        "k_05pct": 1.695504
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.801547,
+        "k_10pct": 1.32893,
+        "k_05pct": 1.60363
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.837095,
+        "k_10pct": 1.402143,
+        "k_05pct": 1.695504
+      },
+      "path_touch_rates": {
+        "0.5": 0.938797,
+        "1.0": 0.408714,
+        "1.5": 0.125519
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 789,
+          "effective_n": 78.9,
+          "k_32pct": 0.796731,
+          "k_10pct": 1.272186,
+          "k_05pct": 1.519947,
+          "k_32pct_shrunk": 0.838293,
+          "k_10pct_shrunk": 1.36905,
+          "k_05pct_shrunk": 1.643823
+        },
+        "excl_2026": {
+          "n": 945,
+          "effective_n": 94.5,
+          "k_32pct": 0.79462,
+          "k_10pct": 1.315405,
+          "k_05pct": 1.61163,
+          "k_32pct_shrunk": 0.83093,
+          "k_10pct_shrunk": 1.380074,
+          "k_05pct_shrunk": 1.684221
+        }
+      }
+    },
+    "NIFTY|india_vix|h21|all": {
+      "fit_date": "2026-12-11",
+      "n": 4047,
+      "effective_n": 192.71,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.880419,
+        "k_10pct": 1.480898,
+        "k_05pct": 1.764998
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.880419,
+        "k_10pct": 1.480898,
+        "k_05pct": 1.764998
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.880419,
+        "k_10pct": 1.480898,
+        "k_05pct": 1.764998
+      },
+      "path_touch_rates": {
+        "0.5": 0.945886,
+        "1.0": 0.47492,
+        "1.5": 0.187052
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3795,
+          "effective_n": 180.71,
+          "k_32pct": 0.873215,
+          "k_10pct": 1.472281,
+          "k_05pct": 1.747898,
+          "k_32pct_shrunk": 0.873215,
+          "k_10pct_shrunk": 1.472281,
+          "k_05pct_shrunk": 1.747898
+        },
+        "excl_2026": {
+          "n": 3834,
+          "effective_n": 182.57,
+          "k_32pct": 0.873522,
+          "k_10pct": 1.450985,
+          "k_05pct": 1.689422,
+          "k_32pct_shrunk": 0.873522,
+          "k_10pct_shrunk": 1.450985,
+          "k_05pct_shrunk": 1.689422
+        }
+      }
+    },
+    "NIFTY|india_vix|h21|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 717,
+      "effective_n": 34.14,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_lt_13' (effective_n=34.14 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.900807,
+        "k_10pct": 1.51372,
+        "k_05pct": 1.813747
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.960524,
+        "k_10pct": 1.609859,
+        "k_05pct": 1.956538
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.900807,
+        "k_10pct": 1.51372,
+        "k_05pct": 1.813747
+      },
+      "path_touch_rates": {
+        "0.5": 0.960948,
+        "1.0": 0.550907,
+        "1.5": 0.223152
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 714,
+          "effective_n": 34.0,
+          "k_32pct": 0.960476,
+          "k_10pct": 1.610072,
+          "k_05pct": 1.956928,
+          "k_32pct_shrunk": 0.895356,
+          "k_10pct_shrunk": 1.507243,
+          "k_05pct_shrunk": 1.800935
+        },
+        "excl_2026": {
+          "n": 641,
+          "effective_n": 30.52,
+          "k_32pct": 0.929275,
+          "k_10pct": 1.547341,
+          "k_05pct": 1.865293,
+          "k_32pct_shrunk": 0.886559,
+          "k_10pct_shrunk": 1.473516,
+          "k_05pct_shrunk": 1.730547
+        }
+      }
+    },
+    "NIFTY|india_vix|h21|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2366,
+      "effective_n": 112.67,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.901612,
+        "k_10pct": 1.539886,
+        "k_05pct": 1.851898
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.901612,
+        "k_10pct": 1.539886,
+        "k_05pct": 1.851898
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.901612,
+        "k_10pct": 1.539886,
+        "k_05pct": 1.851898
+      },
+      "path_touch_rates": {
+        "0.5": 0.93787,
+        "1.0": 0.486052,
+        "1.5": 0.210059
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2292,
+          "effective_n": 109.14,
+          "k_32pct": 0.892607,
+          "k_10pct": 1.510058,
+          "k_05pct": 1.80208,
+          "k_32pct_shrunk": 0.892607,
+          "k_10pct_shrunk": 1.510058,
+          "k_05pct_shrunk": 1.80208
+        },
+        "excl_2026": {
+          "n": 2248,
+          "effective_n": 107.05,
+          "k_32pct": 0.900318,
+          "k_10pct": 1.492752,
+          "k_05pct": 1.77424,
+          "k_32pct_shrunk": 0.900318,
+          "k_10pct_shrunk": 1.492752,
+          "k_05pct_shrunk": 1.77424
+        }
+      }
+    },
+    "NIFTY|india_vix|h21|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 964,
+      "effective_n": 45.9,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_gt_20' (effective_n=45.9 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.856629,
+        "k_10pct": 1.396092,
+        "k_05pct": 1.671939
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.804798,
+        "k_10pct": 1.211328,
+        "k_05pct": 1.469197
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.856629,
+        "k_10pct": 1.396092,
+        "k_05pct": 1.671939
+      },
+      "path_touch_rates": {
+        "0.5": 0.954357,
+        "1.0": 0.391079,
+        "1.5": 0.103734
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 789,
+          "effective_n": 37.57,
+          "k_32pct": 0.78559,
+          "k_10pct": 1.140197,
+          "k_05pct": 1.366006,
+          "k_32pct_shrunk": 0.849285,
+          "k_10pct_shrunk": 1.38159,
+          "k_05pct_shrunk": 1.643604
+        },
+        "excl_2026": {
+          "n": 945,
+          "effective_n": 45.0,
+          "k_32pct": 0.807138,
+          "k_10pct": 1.216426,
+          "k_05pct": 1.475682,
+          "k_32pct_shrunk": 0.85292,
+          "k_10pct_shrunk": 1.378191,
+          "k_05pct_shrunk": 1.623089
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h1|all": {
+      "fit_date": "2026-12-11",
+      "n": 4998,
+      "effective_n": 4998.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.82776,
+        "k_10pct": 1.441976,
+        "k_05pct": 1.792244
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.82776,
+        "k_10pct": 1.441976,
+        "k_05pct": 1.792244
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.82776,
+        "k_10pct": 1.441976,
+        "k_05pct": 1.792244
+      },
+      "path_touch_rates": {
+        "0.5": 0.882953,
+        "1.0": 0.409364,
+        "1.5": 0.155062
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 4761,
+          "effective_n": 4761.0,
+          "k_32pct": 0.827746,
+          "k_10pct": 1.44199,
+          "k_05pct": 1.781345,
+          "k_32pct_shrunk": 0.827746,
+          "k_10pct_shrunk": 1.44199,
+          "k_05pct_shrunk": 1.781345
+        },
+        "excl_2026": {
+          "n": 4810,
+          "effective_n": 4810.0,
+          "k_32pct": 0.825847,
+          "k_10pct": 1.434847,
+          "k_05pct": 1.772807,
+          "k_32pct_shrunk": 0.825847,
+          "k_10pct_shrunk": 1.434847,
+          "k_05pct_shrunk": 1.772807
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h1|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 644,
+      "effective_n": 644.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.835508,
+        "k_10pct": 1.387929,
+        "k_05pct": 1.654411
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.835508,
+        "k_10pct": 1.387929,
+        "k_05pct": 1.654411
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.835508,
+        "k_10pct": 1.387929,
+        "k_05pct": 1.654411
+      },
+      "path_touch_rates": {
+        "0.5": 0.891304,
+        "1.0": 0.420807,
+        "1.5": 0.141304
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 641,
+          "effective_n": 641.0,
+          "k_32pct": 0.826368,
+          "k_10pct": 1.384637,
+          "k_05pct": 1.637583,
+          "k_32pct_shrunk": 0.826368,
+          "k_10pct_shrunk": 1.384637,
+          "k_05pct_shrunk": 1.637583
+        },
+        "excl_2026": {
+          "n": 573,
+          "effective_n": 573.0,
+          "k_32pct": 0.824066,
+          "k_10pct": 1.37204,
+          "k_05pct": 1.583041,
+          "k_32pct_shrunk": 0.824066,
+          "k_10pct_shrunk": 1.37204,
+          "k_05pct_shrunk": 1.583041
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h1|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2185,
+      "effective_n": 2185.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.827722,
+        "k_10pct": 1.471738,
+        "k_05pct": 1.834979
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.827722,
+        "k_10pct": 1.471738,
+        "k_05pct": 1.834979
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.827722,
+        "k_10pct": 1.471738,
+        "k_05pct": 1.834979
+      },
+      "path_touch_rates": {
+        "0.5": 0.886041,
+        "1.0": 0.405034,
+        "1.5": 0.156979
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2113,
+          "effective_n": 2113.0,
+          "k_32pct": 0.833848,
+          "k_10pct": 1.472513,
+          "k_05pct": 1.821295,
+          "k_32pct_shrunk": 0.833848,
+          "k_10pct_shrunk": 1.472513,
+          "k_05pct_shrunk": 1.821295
+        },
+        "excl_2026": {
+          "n": 2075,
+          "effective_n": 2075.0,
+          "k_32pct": 0.827806,
+          "k_10pct": 1.467204,
+          "k_05pct": 1.818083,
+          "k_32pct_shrunk": 0.827806,
+          "k_10pct_shrunk": 1.467204,
+          "k_05pct_shrunk": 1.818083
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h1|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 888,
+      "effective_n": 888.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.844401,
+        "k_10pct": 1.449036,
+        "k_05pct": 1.811571
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.844401,
+        "k_10pct": 1.449036,
+        "k_05pct": 1.811571
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.844401,
+        "k_10pct": 1.449036,
+        "k_05pct": 1.811571
+      },
+      "path_touch_rates": {
+        "0.5": 0.886261,
+        "1.0": 0.422297,
+        "1.5": 0.164414
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 726,
+          "effective_n": 726.0,
+          "k_32pct": 0.841321,
+          "k_10pct": 1.449274,
+          "k_05pct": 1.79757,
+          "k_32pct_shrunk": 0.841321,
+          "k_10pct_shrunk": 1.449274,
+          "k_05pct_shrunk": 1.79757
+        },
+        "excl_2026": {
+          "n": 881,
+          "effective_n": 881.0,
+          "k_32pct": 0.841576,
+          "k_10pct": 1.449029,
+          "k_05pct": 1.810284,
+          "k_32pct_shrunk": 0.841576,
+          "k_10pct_shrunk": 1.449029,
+          "k_05pct_shrunk": 1.810284
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h5|all": {
+      "fit_date": "2026-12-11",
+      "n": 4998,
+      "effective_n": 999.6,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.931147,
+        "k_10pct": 1.524276,
+        "k_05pct": 1.869364
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.931147,
+        "k_10pct": 1.524276,
+        "k_05pct": 1.869364
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.931147,
+        "k_10pct": 1.524276,
+        "k_05pct": 1.869364
+      },
+      "path_touch_rates": {
+        "0.5": 0.938976,
+        "1.0": 0.493397,
+        "1.5": 0.20048
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 4761,
+          "effective_n": 952.2,
+          "k_32pct": 0.931241,
+          "k_10pct": 1.5138,
+          "k_05pct": 1.849727,
+          "k_32pct_shrunk": 0.931241,
+          "k_10pct_shrunk": 1.5138,
+          "k_05pct_shrunk": 1.849727
+        },
+        "excl_2026": {
+          "n": 4810,
+          "effective_n": 962.0,
+          "k_32pct": 0.928885,
+          "k_10pct": 1.515484,
+          "k_05pct": 1.859555,
+          "k_32pct_shrunk": 0.928885,
+          "k_10pct_shrunk": 1.515484,
+          "k_05pct_shrunk": 1.859555
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h5|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 644,
+      "effective_n": 128.8,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.939526,
+        "k_10pct": 1.559847,
+        "k_05pct": 1.891544
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.939526,
+        "k_10pct": 1.559847,
+        "k_05pct": 1.891544
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.939526,
+        "k_10pct": 1.559847,
+        "k_05pct": 1.891544
+      },
+      "path_touch_rates": {
+        "0.5": 0.948758,
+        "1.0": 0.495342,
+        "1.5": 0.209627
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 641,
+          "effective_n": 128.2,
+          "k_32pct": 0.942277,
+          "k_10pct": 1.562189,
+          "k_05pct": 1.89797,
+          "k_32pct_shrunk": 0.942277,
+          "k_10pct_shrunk": 1.562189,
+          "k_05pct_shrunk": 1.89797
+        },
+        "excl_2026": {
+          "n": 573,
+          "effective_n": 114.6,
+          "k_32pct": 0.938602,
+          "k_10pct": 1.540339,
+          "k_05pct": 1.900355,
+          "k_32pct_shrunk": 0.938602,
+          "k_10pct_shrunk": 1.540339,
+          "k_05pct_shrunk": 1.900355
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h5|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2185,
+      "effective_n": 437.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.946705,
+        "k_10pct": 1.54453,
+        "k_05pct": 1.919251
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.946705,
+        "k_10pct": 1.54453,
+        "k_05pct": 1.919251
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.946705,
+        "k_10pct": 1.54453,
+        "k_05pct": 1.919251
+      },
+      "path_touch_rates": {
+        "0.5": 0.940961,
+        "1.0": 0.504805,
+        "1.5": 0.204577
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2113,
+          "effective_n": 422.6,
+          "k_32pct": 0.945505,
+          "k_10pct": 1.53828,
+          "k_05pct": 1.919085,
+          "k_32pct_shrunk": 0.945505,
+          "k_10pct_shrunk": 1.53828,
+          "k_05pct_shrunk": 1.919085
+        },
+        "excl_2026": {
+          "n": 2075,
+          "effective_n": 415.0,
+          "k_32pct": 0.952147,
+          "k_10pct": 1.538655,
+          "k_05pct": 1.916131,
+          "k_32pct_shrunk": 0.952147,
+          "k_10pct_shrunk": 1.538655,
+          "k_05pct_shrunk": 1.916131
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h5|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 888,
+      "effective_n": 177.6,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.86561,
+        "k_10pct": 1.471653,
+        "k_05pct": 1.821759
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.86561,
+        "k_10pct": 1.471653,
+        "k_05pct": 1.821759
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.86561,
+        "k_10pct": 1.471653,
+        "k_05pct": 1.821759
+      },
+      "path_touch_rates": {
+        "0.5": 0.943694,
+        "1.0": 0.488739,
+        "1.5": 0.191441
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 726,
+          "effective_n": 145.2,
+          "k_32pct": 0.868099,
+          "k_10pct": 1.429678,
+          "k_05pct": 1.726667,
+          "k_32pct_shrunk": 0.868099,
+          "k_10pct_shrunk": 1.429678,
+          "k_05pct_shrunk": 1.726667
+        },
+        "excl_2026": {
+          "n": 881,
+          "effective_n": 176.2,
+          "k_32pct": 0.855537,
+          "k_10pct": 1.466972,
+          "k_05pct": 1.819318,
+          "k_32pct_shrunk": 0.855537,
+          "k_10pct_shrunk": 1.466972,
+          "k_05pct_shrunk": 1.819318
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h10|all": {
+      "fit_date": "2026-12-11",
+      "n": 4998,
+      "effective_n": 499.8,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.927608,
+        "k_10pct": 1.55523,
+        "k_05pct": 1.909307
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.927608,
+        "k_10pct": 1.55523,
+        "k_05pct": 1.909307
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.927608,
+        "k_10pct": 1.55523,
+        "k_05pct": 1.909307
+      },
+      "path_touch_rates": {
+        "0.5": 0.958784,
+        "1.0": 0.522409,
+        "1.5": 0.207283
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 4761,
+          "effective_n": 476.1,
+          "k_32pct": 0.927607,
+          "k_10pct": 1.54303,
+          "k_05pct": 1.874812,
+          "k_32pct_shrunk": 0.927607,
+          "k_10pct_shrunk": 1.54303,
+          "k_05pct_shrunk": 1.874812
+        },
+        "excl_2026": {
+          "n": 4810,
+          "effective_n": 481.0,
+          "k_32pct": 0.927687,
+          "k_10pct": 1.547977,
+          "k_05pct": 1.899325,
+          "k_32pct_shrunk": 0.927687,
+          "k_10pct_shrunk": 1.547977,
+          "k_05pct_shrunk": 1.899325
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h10|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 644,
+      "effective_n": 64.4,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_lt_13' (effective_n=64.4 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.950448,
+        "k_10pct": 1.560516,
+        "k_05pct": 1.871235
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.985914,
+        "k_10pct": 1.568724,
+        "k_05pct": 1.812116
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.950448,
+        "k_10pct": 1.560516,
+        "k_05pct": 1.871235
+      },
+      "path_touch_rates": {
+        "0.5": 0.965839,
+        "1.0": 0.568323,
+        "1.5": 0.231366
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 641,
+          "effective_n": 64.1,
+          "k_32pct": 0.987577,
+          "k_10pct": 1.569484,
+          "k_05pct": 1.812938,
+          "k_32pct_shrunk": 0.951032,
+          "k_10pct_shrunk": 1.553363,
+          "k_05pct_shrunk": 1.850643
+        },
+        "excl_2026": {
+          "n": 573,
+          "effective_n": 57.3,
+          "k_32pct": 0.987146,
+          "k_10pct": 1.556526,
+          "k_05pct": 1.790734,
+          "k_32pct_shrunk": 0.949346,
+          "k_10pct_shrunk": 1.551091,
+          "k_05pct_shrunk": 1.859768
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h10|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2185,
+      "effective_n": 218.5,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.951377,
+        "k_10pct": 1.62147,
+        "k_05pct": 1.988026
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.951377,
+        "k_10pct": 1.62147,
+        "k_05pct": 1.988026
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.951377,
+        "k_10pct": 1.62147,
+        "k_05pct": 1.988026
+      },
+      "path_touch_rates": {
+        "0.5": 0.960183,
+        "1.0": 0.535927,
+        "1.5": 0.218307
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2113,
+          "effective_n": 211.3,
+          "k_32pct": 0.949832,
+          "k_10pct": 1.611219,
+          "k_05pct": 1.959769,
+          "k_32pct_shrunk": 0.949832,
+          "k_10pct_shrunk": 1.611219,
+          "k_05pct_shrunk": 1.959769
+        },
+        "excl_2026": {
+          "n": 2075,
+          "effective_n": 207.5,
+          "k_32pct": 0.955896,
+          "k_10pct": 1.615082,
+          "k_05pct": 1.966288,
+          "k_32pct_shrunk": 0.955896,
+          "k_10pct_shrunk": 1.615082,
+          "k_05pct_shrunk": 1.966288
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h10|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 888,
+      "effective_n": 88.8,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_gt_20' (effective_n=88.8 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.885262,
+        "k_10pct": 1.489054,
+        "k_05pct": 1.828217
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.837574,
+        "k_10pct": 1.414531,
+        "k_05pct": 1.7369
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.885262,
+        "k_10pct": 1.489054,
+        "k_05pct": 1.828217
+      },
+      "path_touch_rates": {
+        "0.5": 0.953829,
+        "1.0": 0.47973,
+        "1.5": 0.163288
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 726,
+          "effective_n": 72.6,
+          "k_32pct": 0.837538,
+          "k_10pct": 1.362051,
+          "k_05pct": 1.62826,
+          "k_32pct_shrunk": 0.889722,
+          "k_10pct_shrunk": 1.466906,
+          "k_05pct_shrunk": 1.771106
+        },
+        "excl_2026": {
+          "n": 881,
+          "effective_n": 88.1,
+          "k_32pct": 0.831637,
+          "k_10pct": 1.41056,
+          "k_05pct": 1.750352,
+          "k_32pct_shrunk": 0.8827,
+          "k_10pct_shrunk": 1.483615,
+          "k_05pct_shrunk": 1.829551
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h21|all": {
+      "fit_date": "2026-12-11",
+      "n": 4991,
+      "effective_n": 237.67,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.967194,
+        "k_10pct": 1.600741,
+        "k_05pct": 1.935434
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.967194,
+        "k_10pct": 1.600741,
+        "k_05pct": 1.935434
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.967194,
+        "k_10pct": 1.600741,
+        "k_05pct": 1.935434
+      },
+      "path_touch_rates": {
+        "0.5": 0.969144,
+        "1.0": 0.542777,
+        "1.5": 0.23322
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 4754,
+          "effective_n": 226.38,
+          "k_32pct": 0.963181,
+          "k_10pct": 1.591371,
+          "k_05pct": 1.909339,
+          "k_32pct_shrunk": 0.963181,
+          "k_10pct_shrunk": 1.591371,
+          "k_05pct_shrunk": 1.909339
+        },
+        "excl_2026": {
+          "n": 4810,
+          "effective_n": 229.05,
+          "k_32pct": 0.963195,
+          "k_10pct": 1.586388,
+          "k_05pct": 1.880704,
+          "k_32pct_shrunk": 0.963195,
+          "k_10pct_shrunk": 1.586388,
+          "k_05pct_shrunk": 1.880704
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h21|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 644,
+      "effective_n": 30.67,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_lt_13' (effective_n=30.67 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.988046,
+        "k_10pct": 1.634709,
+        "k_05pct": 1.992973
+      },
+      "multipliers_raw": {
+        "k_32pct": 1.056036,
+        "k_10pct": 1.745462,
+        "k_05pct": 2.180579
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.988046,
+        "k_10pct": 1.634709,
+        "k_05pct": 1.992973
+      },
+      "path_touch_rates": {
+        "0.5": 0.976708,
+        "1.0": 0.619565,
+        "1.5": 0.268634
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 641,
+          "effective_n": 30.52,
+          "k_32pct": 1.055785,
+          "k_10pct": 1.747551,
+          "k_05pct": 2.193135,
+          "k_32pct_shrunk": 0.984835,
+          "k_10pct_shrunk": 1.627891,
+          "k_05pct_shrunk": 1.9757
+        },
+        "excl_2026": {
+          "n": 573,
+          "effective_n": 27.29,
+          "k_32pct": 1.027351,
+          "k_10pct": 1.69693,
+          "k_05pct": 2.055652,
+          "k_32pct_shrunk": 0.97695,
+          "k_10pct_shrunk": 1.610087,
+          "k_05pct_shrunk": 1.918212
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h21|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 2178,
+      "effective_n": 103.71,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.970416,
+        "k_10pct": 1.63513,
+        "k_05pct": 2.002064
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.970416,
+        "k_10pct": 1.63513,
+        "k_05pct": 2.002064
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.970416,
+        "k_10pct": 1.63513,
+        "k_05pct": 2.002064
+      },
+      "path_touch_rates": {
+        "0.5": 0.961433,
+        "1.0": 0.550046,
+        "1.5": 0.251148
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 2106,
+          "effective_n": 100.29,
+          "k_32pct": 0.964478,
+          "k_10pct": 1.613656,
+          "k_05pct": 1.934627,
+          "k_32pct_shrunk": 0.964478,
+          "k_10pct_shrunk": 1.613656,
+          "k_05pct_shrunk": 1.934627
+        },
+        "excl_2026": {
+          "n": 2075,
+          "effective_n": 98.81,
+          "k_32pct": 0.970953,
+          "k_10pct": 1.601248,
+          "k_05pct": 1.90327,
+          "k_32pct_shrunk": 0.967051,
+          "k_10pct_shrunk": 1.593774,
+          "k_05pct_shrunk": 1.891919
+        }
+      }
+    },
+    "NIFTY|iv_30d_monthly|h21|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 888,
+      "effective_n": 42.29,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_gt_20' (effective_n=42.29 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.932827,
+        "k_10pct": 1.508989,
+        "k_05pct": 1.820581
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.851563,
+        "k_10pct": 1.292029,
+        "k_05pct": 1.548998
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.932827,
+        "k_10pct": 1.508989,
+        "k_05pct": 1.820581
+      },
+      "path_touch_rates": {
+        "0.5": 0.968468,
+        "1.0": 0.453829,
+        "1.5": 0.146396
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 726,
+          "effective_n": 34.57,
+          "k_32pct": 0.83348,
+          "k_10pct": 1.226865,
+          "k_05pct": 1.448831,
+          "k_32pct_shrunk": 0.929862,
+          "k_10pct_shrunk": 1.497732,
+          "k_05pct_shrunk": 1.791038
+        },
+        "excl_2026": {
+          "n": 881,
+          "effective_n": 41.95,
+          "k_32pct": 0.851651,
+          "k_10pct": 1.295232,
+          "k_05pct": 1.549696,
+          "k_32pct_shrunk": 0.930231,
+          "k_10pct_shrunk": 1.500344,
+          "k_05pct_shrunk": 1.782882
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h1|all": {
+      "fit_date": "2026-12-11",
+      "n": 3301,
+      "effective_n": 3301.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.850457,
+        "k_10pct": 1.547842,
+        "k_05pct": 1.938656
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.850457,
+        "k_10pct": 1.547842,
+        "k_05pct": 1.938656
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.850457,
+        "k_10pct": 1.547842,
+        "k_05pct": 1.938656
+      },
+      "path_touch_rates": {
+        "0.5": 0.904574,
+        "1.0": 0.455317,
+        "1.5": 0.189034
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3079,
+          "effective_n": 3079.0,
+          "k_32pct": 0.842142,
+          "k_10pct": 1.547621,
+          "k_05pct": 1.935386,
+          "k_32pct_shrunk": 0.842142,
+          "k_10pct_shrunk": 1.547621,
+          "k_05pct_shrunk": 1.935386
+        },
+        "excl_2026": {
+          "n": 3105,
+          "effective_n": 3105.0,
+          "k_32pct": 0.843764,
+          "k_10pct": 1.545637,
+          "k_05pct": 1.935485,
+          "k_32pct_shrunk": 0.843764,
+          "k_10pct_shrunk": 1.545637,
+          "k_05pct_shrunk": 1.935485
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h1|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 627,
+      "effective_n": 627.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.834209,
+        "k_10pct": 1.463325,
+        "k_05pct": 1.792234
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.834209,
+        "k_10pct": 1.463325,
+        "k_05pct": 1.792234
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.834209,
+        "k_10pct": 1.463325,
+        "k_05pct": 1.792234
+      },
+      "path_touch_rates": {
+        "0.5": 0.91547,
+        "1.0": 0.443381,
+        "1.5": 0.180223
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 624,
+          "effective_n": 624.0,
+          "k_32pct": 0.82627,
+          "k_10pct": 1.461828,
+          "k_05pct": 1.784249,
+          "k_32pct_shrunk": 0.82627,
+          "k_10pct_shrunk": 1.461828,
+          "k_05pct_shrunk": 1.784249
+        },
+        "excl_2026": {
+          "n": 556,
+          "effective_n": 556.0,
+          "k_32pct": 0.845546,
+          "k_10pct": 1.454554,
+          "k_05pct": 1.777909,
+          "k_32pct_shrunk": 0.845546,
+          "k_10pct_shrunk": 1.454554,
+          "k_05pct_shrunk": 1.777909
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h1|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 1968,
+      "effective_n": 1968.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.833212,
+        "k_10pct": 1.545019,
+        "k_05pct": 1.971689
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.833212,
+        "k_10pct": 1.545019,
+        "k_05pct": 1.971689
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.833212,
+        "k_10pct": 1.545019,
+        "k_05pct": 1.971689
+      },
+      "path_touch_rates": {
+        "0.5": 0.89939,
+        "1.0": 0.450711,
+        "1.5": 0.188008
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 1896,
+          "effective_n": 1896.0,
+          "k_32pct": 0.83215,
+          "k_10pct": 1.542779,
+          "k_05pct": 1.962001,
+          "k_32pct_shrunk": 0.83215,
+          "k_10pct_shrunk": 1.542779,
+          "k_05pct_shrunk": 1.962001
+        },
+        "excl_2026": {
+          "n": 1850,
+          "effective_n": 1850.0,
+          "k_32pct": 0.825109,
+          "k_10pct": 1.542392,
+          "k_05pct": 1.961441,
+          "k_32pct_shrunk": 0.825109,
+          "k_10pct_shrunk": 1.542392,
+          "k_05pct_shrunk": 1.961441
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h1|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 662,
+      "effective_n": 662.0,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.90205,
+        "k_10pct": 1.621405,
+        "k_05pct": 1.984265
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.90205,
+        "k_10pct": 1.621405,
+        "k_05pct": 1.984265
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.90205,
+        "k_10pct": 1.621405,
+        "k_05pct": 1.984265
+      },
+      "path_touch_rates": {
+        "0.5": 0.909366,
+        "1.0": 0.480363,
+        "1.5": 0.200906
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 515,
+          "effective_n": 515.0,
+          "k_32pct": 0.878375,
+          "k_10pct": 1.652742,
+          "k_05pct": 1.968921,
+          "k_32pct_shrunk": 0.878375,
+          "k_10pct_shrunk": 1.652742,
+          "k_05pct_shrunk": 1.968921
+        },
+        "excl_2026": {
+          "n": 655,
+          "effective_n": 655.0,
+          "k_32pct": 0.894245,
+          "k_10pct": 1.620043,
+          "k_05pct": 1.968921,
+          "k_32pct_shrunk": 0.894245,
+          "k_10pct_shrunk": 1.620043,
+          "k_05pct_shrunk": 1.968921
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h5|all": {
+      "fit_date": "2026-12-11",
+      "n": 3297,
+      "effective_n": 659.4,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.946025,
+        "k_10pct": 1.623281,
+        "k_05pct": 2.032805
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.946025,
+        "k_10pct": 1.623281,
+        "k_05pct": 2.032805
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.946025,
+        "k_10pct": 1.623281,
+        "k_05pct": 2.032805
+      },
+      "path_touch_rates": {
+        "0.5": 0.943282,
+        "1.0": 0.535032,
+        "1.5": 0.244161
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3075,
+          "effective_n": 615.0,
+          "k_32pct": 0.942778,
+          "k_10pct": 1.602715,
+          "k_05pct": 1.994872,
+          "k_32pct_shrunk": 0.942778,
+          "k_10pct_shrunk": 1.602715,
+          "k_05pct_shrunk": 1.994872
+        },
+        "excl_2026": {
+          "n": 3105,
+          "effective_n": 621.0,
+          "k_32pct": 0.94989,
+          "k_10pct": 1.621325,
+          "k_05pct": 2.030337,
+          "k_32pct_shrunk": 0.94989,
+          "k_10pct_shrunk": 1.621325,
+          "k_05pct_shrunk": 2.030337
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h5|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 627,
+      "effective_n": 125.4,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.941788,
+        "k_10pct": 1.600026,
+        "k_05pct": 1.927891
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.941788,
+        "k_10pct": 1.600026,
+        "k_05pct": 1.927891
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.941788,
+        "k_10pct": 1.600026,
+        "k_05pct": 1.927891
+      },
+      "path_touch_rates": {
+        "0.5": 0.942584,
+        "1.0": 0.510367,
+        "1.5": 0.242424
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 624,
+          "effective_n": 124.8,
+          "k_32pct": 0.941391,
+          "k_10pct": 1.605658,
+          "k_05pct": 1.92916,
+          "k_32pct_shrunk": 0.941391,
+          "k_10pct_shrunk": 1.605658,
+          "k_05pct_shrunk": 1.92916
+        },
+        "excl_2026": {
+          "n": 556,
+          "effective_n": 111.2,
+          "k_32pct": 0.994386,
+          "k_10pct": 1.625528,
+          "k_05pct": 1.932614,
+          "k_32pct_shrunk": 0.994386,
+          "k_10pct_shrunk": 1.625528,
+          "k_05pct_shrunk": 1.932614
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h5|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 1964,
+      "effective_n": 392.8,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.936406,
+        "k_10pct": 1.643386,
+        "k_05pct": 2.080777
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.936406,
+        "k_10pct": 1.643386,
+        "k_05pct": 2.080777
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.936406,
+        "k_10pct": 1.643386,
+        "k_05pct": 2.080777
+      },
+      "path_touch_rates": {
+        "0.5": 0.937882,
+        "1.0": 0.524949,
+        "1.5": 0.237271
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 1892,
+          "effective_n": 378.4,
+          "k_32pct": 0.932431,
+          "k_10pct": 1.626013,
+          "k_05pct": 2.079478,
+          "k_32pct_shrunk": 0.932431,
+          "k_10pct_shrunk": 1.626013,
+          "k_05pct_shrunk": 2.079478
+        },
+        "excl_2026": {
+          "n": 1850,
+          "effective_n": 370.0,
+          "k_32pct": 0.933865,
+          "k_10pct": 1.626472,
+          "k_05pct": 2.075112,
+          "k_32pct_shrunk": 0.933865,
+          "k_10pct_shrunk": 1.626472,
+          "k_05pct_shrunk": 2.075112
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h5|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 662,
+      "effective_n": 132.4,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.989198,
+        "k_10pct": 1.585885,
+        "k_05pct": 2.031721
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.989198,
+        "k_10pct": 1.585885,
+        "k_05pct": 2.031721
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.989198,
+        "k_10pct": 1.585885,
+        "k_05pct": 2.031721
+      },
+      "path_touch_rates": {
+        "0.5": 0.960725,
+        "1.0": 0.581571,
+        "1.5": 0.26435
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 515,
+          "effective_n": 103.0,
+          "k_32pct": 0.977892,
+          "k_10pct": 1.535408,
+          "k_05pct": 1.86609,
+          "k_32pct_shrunk": 0.977892,
+          "k_10pct_shrunk": 1.535408,
+          "k_05pct_shrunk": 1.86609
+        },
+        "excl_2026": {
+          "n": 655,
+          "effective_n": 131.0,
+          "k_32pct": 0.978308,
+          "k_10pct": 1.580126,
+          "k_05pct": 2.021873,
+          "k_32pct_shrunk": 0.978308,
+          "k_10pct_shrunk": 1.580126,
+          "k_05pct_shrunk": 2.021873
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h10|all": {
+      "fit_date": "2026-12-11",
+      "n": 3292,
+      "effective_n": 329.2,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.943548,
+        "k_10pct": 1.668602,
+        "k_05pct": 2.088823
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.943548,
+        "k_10pct": 1.668602,
+        "k_05pct": 2.088823
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.943548,
+        "k_10pct": 1.668602,
+        "k_05pct": 2.088823
+      },
+      "path_touch_rates": {
+        "0.5": 0.962333,
+        "1.0": 0.565006,
+        "1.5": 0.243621
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3070,
+          "effective_n": 307.0,
+          "k_32pct": 0.943013,
+          "k_10pct": 1.649022,
+          "k_05pct": 2.059534,
+          "k_32pct_shrunk": 0.943013,
+          "k_10pct_shrunk": 1.649022,
+          "k_05pct_shrunk": 2.059534
+        },
+        "excl_2026": {
+          "n": 3105,
+          "effective_n": 310.5,
+          "k_32pct": 0.951172,
+          "k_10pct": 1.657749,
+          "k_05pct": 2.068281,
+          "k_32pct_shrunk": 0.951172,
+          "k_10pct_shrunk": 1.657749,
+          "k_05pct_shrunk": 2.068281
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h10|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 627,
+      "effective_n": 62.7,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_lt_13' (effective_n=62.7 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.950437,
+        "k_10pct": 1.623957,
+        "k_05pct": 1.972376
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.961425,
+        "k_10pct": 1.552752,
+        "k_05pct": 1.786654
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.950437,
+        "k_10pct": 1.623957,
+        "k_05pct": 1.972376
+      },
+      "path_touch_rates": {
+        "0.5": 0.936204,
+        "1.0": 0.558214,
+        "1.5": 0.240829
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 624,
+          "effective_n": 62.4,
+          "k_32pct": 0.961994,
+          "k_10pct": 1.553108,
+          "k_05pct": 1.789345,
+          "k_32pct_shrunk": 0.950306,
+          "k_10pct_shrunk": 1.612168,
+          "k_05pct_shrunk": 1.955718
+        },
+        "excl_2026": {
+          "n": 556,
+          "effective_n": 55.6,
+          "k_32pct": 0.990655,
+          "k_10pct": 1.571465,
+          "k_05pct": 1.816493,
+          "k_32pct_shrunk": 0.96528,
+          "k_10pct_shrunk": 1.626917,
+          "k_05pct_shrunk": 1.97831
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h10|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 1959,
+      "effective_n": 195.9,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 0.936857,
+        "k_10pct": 1.782705,
+        "k_05pct": 2.243588
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.936857,
+        "k_10pct": 1.782705,
+        "k_05pct": 2.243588
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.936857,
+        "k_10pct": 1.782705,
+        "k_05pct": 2.243588
+      },
+      "path_touch_rates": {
+        "0.5": 0.968351,
+        "1.0": 0.54977,
+        "1.5": 0.246554
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 1887,
+          "effective_n": 188.7,
+          "k_32pct": 0.936671,
+          "k_10pct": 1.769175,
+          "k_05pct": 2.237424,
+          "k_32pct_shrunk": 0.936671,
+          "k_10pct_shrunk": 1.769175,
+          "k_05pct_shrunk": 2.237424
+        },
+        "excl_2026": {
+          "n": 1850,
+          "effective_n": 185.0,
+          "k_32pct": 0.93662,
+          "k_10pct": 1.754762,
+          "k_05pct": 2.188714,
+          "k_32pct_shrunk": 0.93662,
+          "k_10pct_shrunk": 1.754762,
+          "k_05pct_shrunk": 2.188714
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h10|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 662,
+      "effective_n": 66.2,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_gt_20' (effective_n=66.2 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.935712,
+        "k_10pct": 1.617003,
+        "k_05pct": 2.03891
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.923874,
+        "k_10pct": 1.53906,
+        "k_05pct": 1.963513
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.935712,
+        "k_10pct": 1.617003,
+        "k_05pct": 2.03891
+      },
+      "path_touch_rates": {
+        "0.5": 0.968278,
+        "1.0": 0.60574,
+        "1.5": 0.228097
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 515,
+          "effective_n": 51.5,
+          "k_32pct": 0.921861,
+          "k_10pct": 1.503478,
+          "k_05pct": 1.785118,
+          "k_32pct_shrunk": 0.935823,
+          "k_10pct_shrunk": 1.599547,
+          "k_05pct_shrunk": 1.966251
+        },
+        "excl_2026": {
+          "n": 655,
+          "effective_n": 65.5,
+          "k_32pct": 0.915148,
+          "k_10pct": 1.532299,
+          "k_05pct": 1.974204,
+          "k_32pct_shrunk": 0.936915,
+          "k_10pct_shrunk": 1.6081,
+          "k_05pct_shrunk": 2.031048
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h21|all": {
+      "fit_date": "2026-12-11",
+      "n": 3285,
+      "effective_n": 156.43,
+      "shrinkage_applied": false,
+      "prior_n": null,
+      "warning": null,
+      "multipliers": {
+        "k_32pct": 1.005763,
+        "k_10pct": 1.769292,
+        "k_05pct": 2.221145
+      },
+      "multipliers_raw": {
+        "k_32pct": 1.005763,
+        "k_10pct": 1.769292,
+        "k_05pct": 2.221145
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 1.005763,
+        "k_10pct": 1.769292,
+        "k_05pct": 2.221145
+      },
+      "path_touch_rates": {
+        "0.5": 0.974125,
+        "1.0": 0.582648,
+        "1.5": 0.273668
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 3063,
+          "effective_n": 145.86,
+          "k_32pct": 1.002552,
+          "k_10pct": 1.727588,
+          "k_05pct": 2.164785,
+          "k_32pct_shrunk": 1.002552,
+          "k_10pct_shrunk": 1.727588,
+          "k_05pct_shrunk": 2.164785
+        },
+        "excl_2026": {
+          "n": 3105,
+          "effective_n": 147.86,
+          "k_32pct": 1.004896,
+          "k_10pct": 1.724479,
+          "k_05pct": 2.147083,
+          "k_32pct_shrunk": 1.004896,
+          "k_10pct_shrunk": 1.724479,
+          "k_05pct_shrunk": 2.147083
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h21|vix_lt_13": {
+      "fit_date": "2026-12-11",
+      "n": 627,
+      "effective_n": 29.86,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_lt_13' (effective_n=29.86 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 1.011051,
+        "k_10pct": 1.745711,
+        "k_05pct": 2.223828
+      },
+      "multipliers_raw": {
+        "k_32pct": 1.028759,
+        "k_10pct": 1.666741,
+        "k_05pct": 2.232813
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 1.011051,
+        "k_10pct": 1.745711,
+        "k_05pct": 2.223828
+      },
+      "path_touch_rates": {
+        "0.5": 0.963317,
+        "1.0": 0.620415,
+        "1.5": 0.229665
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 624,
+          "effective_n": 29.71,
+          "k_32pct": 1.021512,
+          "k_10pct": 1.668496,
+          "k_05pct": 2.235861,
+          "k_32pct_shrunk": 1.006895,
+          "k_10pct_shrunk": 1.714053,
+          "k_05pct_shrunk": 2.181065
+        },
+        "excl_2026": {
+          "n": 556,
+          "effective_n": 26.48,
+          "k_32pct": 1.068703,
+          "k_10pct": 1.655132,
+          "k_05pct": 2.166758,
+          "k_32pct_shrunk": 1.018255,
+          "k_10pct_shrunk": 1.70996,
+          "k_05pct_shrunk": 2.151202
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h21|vix_13_20": {
+      "fit_date": "2026-12-11",
+      "n": 1952,
+      "effective_n": 92.95,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_13_20' (effective_n=92.95 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 1.008204,
+        "k_10pct": 1.831202,
+        "k_05pct": 2.267644
+      },
+      "multipliers_raw": {
+        "k_32pct": 1.01083,
+        "k_10pct": 1.897808,
+        "k_05pct": 2.31767
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 1.008204,
+        "k_10pct": 1.831202,
+        "k_05pct": 2.267644
+      },
+      "path_touch_rates": {
+        "0.5": 0.974898,
+        "1.0": 0.56916,
+        "1.5": 0.297643
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 1880,
+          "effective_n": 89.52,
+          "k_32pct": 1.005517,
+          "k_10pct": 1.870104,
+          "k_05pct": 2.259224,
+          "k_32pct_shrunk": 1.003953,
+          "k_10pct_shrunk": 1.794906,
+          "k_05pct_shrunk": 2.209393
+        },
+        "excl_2026": {
+          "n": 1850,
+          "effective_n": 88.1,
+          "k_32pct": 1.002336,
+          "k_10pct": 1.854274,
+          "k_05pct": 2.230823,
+          "k_32pct_shrunk": 1.003697,
+          "k_10pct_shrunk": 1.785271,
+          "k_05pct_shrunk": 2.186304
+        }
+      }
+    },
+    "BANKNIFTY|iv_30d_monthly|h21|vix_gt_20": {
+      "fit_date": "2026-12-11",
+      "n": 662,
+      "effective_n": 31.52,
+      "shrinkage_applied": true,
+      "prior_n": 100.0,
+      "warning": "Sparse regime 'vix_gt_20' (effective_n=31.52 < 100); multipliers shrunk toward 'all' prior (weight=100).",
+      "multipliers": {
+        "k_32pct": 0.993454,
+        "k_10pct": 1.713021,
+        "k_05pct": 2.135577
+      },
+      "multipliers_raw": {
+        "k_32pct": 0.954404,
+        "k_10pct": 1.534497,
+        "k_05pct": 1.864103
+      },
+      "multipliers_shrunk": {
+        "k_32pct": 0.993454,
+        "k_10pct": 1.713021,
+        "k_05pct": 2.135577
+      },
+      "path_touch_rates": {
+        "0.5": 0.980363,
+        "1.0": 0.577039,
+        "1.5": 0.243202
+      },
+      "sensitivity": {
+        "excl_2020": {
+          "n": 515,
+          "effective_n": 24.52,
+          "k_32pct": 0.929843,
+          "k_10pct": 1.436008,
+          "k_05pct": 1.661745,
+          "k_32pct_shrunk": 0.988234,
+          "k_10pct_shrunk": 1.670171,
+          "k_05pct_shrunk": 2.065728
+        },
+        "excl_2026": {
+          "n": 655,
+          "effective_n": 31.19,
+          "k_32pct": 0.955157,
+          "k_10pct": 1.535602,
+          "k_05pct": 1.868311,
+          "k_32pct_shrunk": 0.993071,
+          "k_10pct_shrunk": 1.679574,
+          "k_05pct_shrunk": 2.080806
+        }
+      }
+    }
+  }
+}

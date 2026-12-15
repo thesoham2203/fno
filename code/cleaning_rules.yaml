@@ -1,0 +1,59 @@
+paths:
+  root: "D:/fno"
+  raw_glob: "D:/fno/RAW DATA/FNO_*/*.csv"
+  external_nifty_glob: "D:/fno/external/Historical Index Data/NIFTY 50-*.csv"
+  external_banknifty_glob: "D:/fno/external/Historical Index Data/NIFTY BANK-*.csv"
+  external_vix_glob: "D:/fno/external/Historical Data - India VIX/hist_india_vix_*.csv"
+  portal_volatility_csv: "D:/fno/Indices & Benchmarks Analysis/Daily Volatility of Major Indices (%)/NSE_dailyVolaitility_Monthly_2026-12-14.csv"
+  store_dir: "D:/fno/store"
+  index_derivs_dir: "D:/fno/store/index_derivs"
+  index_ohlc_vix_path: "D:/fno/store/index_ohlc_vix.parquet"
+  daily_index_path: "D:/fno/store/daily_index.parquet"
+  build_report_path: "D:/fno/store/BUILD_REPORT.md"
+
+scope:
+  instruments: ["FUTIDX", "OPTIDX", "FUTIVX"]
+  spot_repair_symbols: ["NIFTY", "BANKNIFTY"]
+  daily_index_symbols: ["NIFTY", "BANKNIFTY"]
+
+loader:
+  raw_date_format: "%d-%b-%y"
+  external_date_format: "%d-%b-%Y"
+  option_type_futures_fix:
+    from_code: "FF"
+    to_code: "XX"
+    instruments: ["FUTIDX", "FUTIVX"]
+  dedup_keys: ["trade_date", "instrument", "symbol", "expiry_date", "strike_price", "option_type"]
+
+spot_repair:
+  invalid_raw_rules:
+    - symbol: "BANKNIFTY"
+      year: 2021
+      frozen_value: 34684.0
+      reason: "UNDERLYING VALUE frozen at 34684.0 across all 248 trading days of 2021"
+  special_session_isodows: [6, 7]
+
+vix_cleaning:
+  invalid_ohlc_dates:
+    - "2013-08-22"
+    - "2021-02-12"
+    - "2021-03-30"
+
+derived:
+  illiquid_lot_multiplier: 5
+  moneyness_band_pct: 0.03
+  nearest_expiry_min_dte: 1
+  interp_30d_min_dte: 2
+  interp_target_days: 30
+  iv_brenner_const: 0.7978845608028654  # sqrt(2 / pi)
+  iv_bs_bounds_pct: [5.0, 90.0]
+
+storage:
+  compression: "zstd"
+  sort_keys: ["trade_date", "symbol", "instrument", "expiry_date", "strike_price", "option_type"]
+  partition_col: "year"
+
+validation:
+  min_spot_coverage_pct: 100.0
+  min_monthly_vol_corr: 0.99
+  expected_audit_index_rows: 3721658

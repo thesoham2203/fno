@@ -1,0 +1,31 @@
+{
+  "config_hash": "b0b76555d70a18bcc6459281c565b85ca650aa6895a9a53db9978b20acd60b67",
+  "subsample_step": 1,
+  "symbols": {
+    "NIFTY": {
+      "total_panel_rows": 5442,
+      "counts_by_h": {
+        "1": 2710,
+        "5": 2706,
+        "10": 2701,
+        "21": 2690
+      },
+      "classical_sec": 2.72,
+      "chronos2_sec": 256.53,
+      "runtime_sec": 259.4
+    },
+    "BANKNIFTY": {
+      "total_panel_rows": 5442,
+      "counts_by_h": {
+        "1": 2710,
+        "5": 2706,
+        "10": 2701,
+        "21": 2690
+      },
+      "classical_sec": 2.64,
+      "chronos2_sec": 265.93,
+      "runtime_sec": 268.69
+    }
+  },
+  "total_runtime_sec": 528.09
+}

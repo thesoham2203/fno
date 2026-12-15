@@ -1,0 +1,22 @@
+header_sig_id,era_scope,raw_column,canonical_column,canonical_type,units,nullability,notes
+SIG_1,2000-01 to 2000-05 (5 empty 0-byte files),(none — 0 bytes),N/A,N/A,N/A,N/A,Empty placeholder files prior to NSE F&O launch on 2000-06-12
+SIG_2,"2000-06 to 2026-12 (319 files, 31,993,854 rows)",INSTRUMENT,instrument,VARCHAR / DICTIONARY(UTF8),code,NOT NULL (0 nulls),"Values: FUTIDX, FUTSTK, OPTIDX, OPTSTK, FUTINT (37 rows in 2003), FUTIVX (452 rows in 2014-2016)"
+SIG_2,2000-06 to 2026-12,SYMBOL,symbol,VARCHAR / DICTIONARY(UTF8),ticker,NOT NULL (0 nulls),"Underlying ticker (e.g., NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, stock symbols)"
+SIG_2,2000-06 to 2026-12,EXPIRY DT,expiry_date,DATE,ISO-8601 date,NOT NULL (0 nulls),Raw format strictly DD-MMM-YY across all 31.99M rows
+SIG_2,2000-06 to 2026-12,STRIKE PRICE,strike_price,"DECIMAL(12,2) or DOUBLE",INR / index pts,NOT NULL (0 nulls),0 for futures (FUTIDX/FUTSTK/FUTINT/FUTIVX); positive strike for options
+SIG_2,2000-06 to 2026-12,OPTION TYPE,option_type,VARCHAR / DICTIONARY(UTF8),code,NOT NULL (0 nulls),XX for futures (plus 360 anomalous FF rows in 2002-2005); CE/PE for index & post-2010 stock options; CA/PA for 2001-2010 American stock options
+SIG_2,2000-06 to 2026-12,MARKET TYPE,market_type,VARCHAR / DICTIONARY(UTF8),code,NOT NULL (0 nulls),"Strictly 'N' across all 31,993,854 rows"
+SIG_2,2000-06 to 2026-12,OPENING PRICE,open_price,DOUBLE,INR / index pts,NOT NULL (0 nulls),"4,583 zero values across dataset when OHLC missing/auction"
+SIG_2,2000-06 to 2026-12,TRADE HIGH PRICE,high_price,DOUBLE,INR / index pts,NOT NULL (0 nulls),"4,536 zero values across dataset"
+SIG_2,2000-06 to 2026-12,TRADE LOW PRICE,low_price,DOUBLE,INR / index pts,NOT NULL (0 nulls),"4,536 zero values across dataset"
+SIG_2,2000-06 to 2026-12,CLOSING PRICE,close_price,DOUBLE,INR / index pts,NOT NULL (0 nulls),"Stale vs settle on >70% of <=2-lot rows in Eras 4-5; 10,891 rows outside [low, high]"
+SIG_2,2000-06 to 2026-12,LAST TRADED PRICE,ltp,DOUBLE,INR / index pts,NOT NULL (0 nulls),766 zero values across dataset
+SIG_2,2000-06 to 2026-12,PREV CLS,prev_close,DOUBLE,INR / index pts,NOT NULL (0 nulls),"12,670 zero values in Era 1; 0 zeros in Eras 2-5"
+SIG_2,2000-06 to 2026-12,SETTLE PRICE,settle_price,DOUBLE,INR / index pts,NOT NULL (0 nulls),Pre-2020-02-06 option expiry=0.0; from 2020-02-06 option expiry=underlying settlement level
+SIG_2,2000-06 to 2026-12,TOT TRADED QTY,volume_qty,BIGINT,units/shares,NOT NULL (0 nulls),In shares/units (qty = contracts * lot). Always > 0 (0 zero-volume rows in dataset)
+SIG_2,2000-06 to 2026-12,TOT TRADED VAL,turnover_inr,DOUBLE,INR (rupees),NOT NULL (0 nulls),Rupees (not lakhs): qty*settle for futures; notional (strike+premium)*qty for options
+SIG_2,2000-06 to 2026-12,OPEN INT,open_interest_qty,BIGINT,units/shares,NOT NULL (0 nulls),"In shares/units; 48,552 rows not divisible by market_lot due to legacy OI across lot transitions"
+SIG_2,2000-06 to 2026-12,CHANGE IN OI,chg_oi_qty,BIGINT,units/shares,NOT NULL (0 nulls),Signed day-over-day OI change in units; can be negative
+SIG_2,2000-06 to 2026-12,MARKET LOT,market_lot,INTEGER,units/contract,"NULLABLE (7,074 nulls)","65 nulls in Era 1 and 7,009 nulls in Era 4; multiple lots coexist during lot-size transitions"
+SIG_2,2000-06 to 2026-12,TIMESTAMP,trade_date,DATE,ISO-8601 date,NOT NULL (0 nulls),Raw format strictly DD-MMM-YY across all 31.99M rows
+SIG_2,2000-06 to 2026-12,UNDERLYING VALUE,underlying_spot,DOUBLE,INR / index pts,"NULLABLE (1,628,443 nulls)",Index spot (when populated) until 2025; NULL on 17%-72% of index days in 2018-2024; split-adjusted backfill mismatch on stock F&O in Eras 1-4
